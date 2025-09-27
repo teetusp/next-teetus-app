@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Libre_Franklin } from "next/font/google";
 import "./globals.css";
+import ProflieBar from "@/components/ProflieBar";
 
 const libre_franklin = Libre_Franklin({
   subsets : ["latin"],
@@ -22,6 +23,7 @@ export default function RootLayout({
       <body
         className={`${libre_franklin.className}`}
       >
+        <ProflieBar />
         {children}
       </body>
     </html>

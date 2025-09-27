@@ -3,6 +3,7 @@ import Image from 'next/image';
 import proflie from '../app/images/proflie.jpg';
 import Link from 'next/link';
 
+
 export default function ProflieBar() {
     return (
         <div className="min-h-screen bg-black text-white font-inter p-4 sm:p-8 lg:p-12">
@@ -56,7 +57,7 @@ export default function ProflieBar() {
                         <div className="flex space-x-10">
 
                             <div className="flex flex-col">
-                                <span className="text-4xl sm:text-5xl font-extrabold text-orange-500">
+                                <span className="text-4xl sm:text-5xl text-orange-500">
                                     3+
                                 </span>
                                 <span className="text-sm uppercase tracking-wider text-gray-400">
@@ -64,7 +65,7 @@ export default function ProflieBar() {
                                 </span>
                             </div>
                             <div className="flex flex-col">
-                                <span className="text-4xl sm:text-5xl font-extrabold text-orange-500">
+                                <span className="text-4xl sm:text-5xl text-orange-500">
                                     10+
                                 </span>
                                 <span className="text-sm uppercase tracking-wider text-gray-400">
